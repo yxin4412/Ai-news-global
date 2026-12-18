@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b52"><title>全球 AI 情报中心</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap"><div class="brand">🌍 全球 AI 情报中心</div><div class="sub">GLOBAL AI INTELLIGENCE DAILY</div><p>免费追踪全球 AI 技术、产品、企业与产业动态</p></div></header>
+<main class="wrap"><section class="hero"><div><span class="label">DAILY BRIEFING</span><h1>全球 AI 动态，一站掌握。</h1><p>公开来源自动采集 · 原文链接直达 · Safari 可辅助翻译</p></div><div class="orb">AI</div></section>
+<div class="tools"><input id="q" placeholder="搜索公司、技术或关键词…"><select id="cat"><option value="">全部分类</option><option>前沿技术</option><option>公司动态</option><option>新产品</option><option>产业商业</option></select><button id="reload">刷新</button></div>
+<div class="stats" id="stats">正在读取情报…</div><div id="news" class="grid"></div><p class="disclaimer">信息来自公开 RSS 与研究论文源。自动分类和重要性评分仅供阅读参考，请以原始来源为准。</p></main>
+<script>
+let all=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){let q=document.querySelector('#q').value.toLowerCase(),cat=document.querySelector('#cat').value;
+let rows=all.filter(n=>(!cat||n.category===cat)&&(!q||[n.title,n.summary,n.source,n.original_title].join(' ').toLowerCase().includes(q)));
+document.querySelector('#stats').textContent=`共收录 ${all.length} 条资讯 · 当前显示 ${rows.length} 条`;
+document.querySelector('#news').innerHTML=rows.map(n=>`<article class="card"><div class="meta"><span>${esc(n.category)}</span><span>关注度 ${n.score}/5</span></div><h2>${esc(n.title)}</h2><p>${esc(n.summary||'来源未提供摘要。')}</p><div class="original">${esc(n.original_title||'')}</div><div class="foot"><span>${esc(n.source)}</span><span>${esc((n.published||'').slice(0,10))}</span></div><a class="link" href="${esc(n.link)}" target="_blank" rel="noopener">阅读原文 ↗</a></article>`).join('')||'<div class="empty">没有找到匹配资讯。稍后再试试。</div>'}
+async function load(){try{let r=await fetch('data/news.json?'+Date.now());if(!r.ok)throw Error();let d=await r.json();all=d.items||[];render();}catch(e){document.querySelector('#stats').textContent='暂时无法读取新闻数据。请稍后刷新，或查看 GitHub Actions 运行状态。'}}
+document.querySelector('#q').addEventListener('input',render);document.querySelector('#cat').addEventListener('change',render);document.querySelector('#reload').addEventListener('click',load);load();
+</script></body></html>

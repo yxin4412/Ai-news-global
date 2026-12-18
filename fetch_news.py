@@ -4,7 +4,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 import feedparser
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "data" / "news.json"
 FEEDS = [
  ("OpenAI","公司动态","https://openai.com/news/rss.xml"),

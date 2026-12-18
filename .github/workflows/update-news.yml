@@ -1,7 +1,7 @@
 YAML
 name: Update AI News
 
-on:
+'on':
   workflow_dispatch:
   schedule:
     - cron: '0 23 * * *'
@@ -14,15 +14,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - run: pip install feedparser
+      - name: Install dependencies
+        run: pip install feedparser
 
-      - run: python fetch_news.py
+      - name: Fetch AI news
+        run: python fetch_news.py
 
       - name: Save news
         run: |

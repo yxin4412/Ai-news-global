@@ -23,6 +23,25 @@ FEEDS = [
  ("arXiv Robotics","前沿技术","https://export.arxiv.org/rss/cs.RO"),
 ]
 def clean(s): return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
+def translate_zh(text):
+    if not text:
+        return ""
+    try:
+        import urllib.parse, urllib.request
+        params = urllib.parse.urlencode({
+            "client": "gtx",
+            "sl": "auto",
+            "tl": "zh-CN",
+            "dt": "t",
+            "q": text[:1500]
+        })
+        url = "https://translate.googleapis.com/translate_a/single?" + params
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        return "".join(x[0] for x in data[0] if x and x[0]) or text
+    except Exception:
+        return text
 def date_of(e):
     try:
         d=parsedate_to_datetime(e.get("published") or e.get("updated"))
@@ -45,6 +64,8 @@ for source,cat,url in FEEDS:
             if uid in seen: continue
             seen.add(uid)
             items.append({"id":uid,"source":source,"category":cat,"title":title,"original_title":title,
+"title_zh":translate_zh(title),
+"summary_zh":translate_zh(summary[:650]),
                           "summary":summary[:650],"link":link,"published":date_of(e),
                           "score":score(title,summary,cat)})
     except Exception: failures.append(source)

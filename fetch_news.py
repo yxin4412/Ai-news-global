@@ -64,10 +64,10 @@ for source,cat,url in FEEDS:
             if uid in seen: continue
             seen.add(uid)
             items.append({"id":uid,"source":source,"category":cat,"title":title,"original_title":title,
-"title_zh":translate_zh(title),
-"summary_zh":translate_zh(summary[:650]),
-                          "summary":summary[:650],"link":link,"published":date_of(e),
-                          "score":score(title,summary,cat)})
+            "title_zh":translate_zh(title),
+            "summary_zh":translate_zh(summary[:650]),
+            "summary":summary[:650],"link":link,"published":date_of(e),
+            "score":score(title,summary,cat)})
     except Exception: failures.append(source)
 items.sort(key=lambda x:(x["published"],x["score"]),reverse=True)
 items=items[:180]

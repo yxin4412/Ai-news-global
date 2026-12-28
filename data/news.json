@@ -1,58 +1,6 @@
 {
-  "updated_at": "2026-12-27T23:19:41.261021+00:00",
+  "updated_at": "2026-12-28T23:30:18.693458+00:00",
   "items": [
-    {
-      "id": "1d920b253cef7de700cba5a1f8597a647542db0f82be092464caf40bf14117e7",
-      "source": "The Verge AI",
-      "category": "新产品",
-      "title": "No human in the loop",
-      "original_title": "No human in the loop",
-      "title_zh": "循环中没有人",
-      "summary_zh": "Timeback 是“迄今为止我在四十年里打造过的最好的产品”。 - Joe Liemandt，2025 年 8 月接受 Colossus 采访想象一下，您是 Alpha School 的一名新入学的小学生，据称这所学校的所有者声称它使当前的 K-12 模型变得过时。你的家庭可能很富有 [...]",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "published": "2026-12-27T23:19:41.190881+00:00",
-      "score": 2
-    },
-    {
-      "id": "050971b56e46480fcadf05c1caa611cd5da8c58e07ecee3385e8c3750db657bc",
-      "source": "The Verge AI",
-      "category": "新产品",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "original_title": "Meta is glasslighting me on smart glasses privacy",
-      "title_zh": "Meta 为我讲解智能眼镜的隐私问题",
-      "summary_zh": "上个月，我收到一封来自 Meta 的奇怪电子邮件。发言人托马斯·理查兹 (Thomas Richards) 主动告诉我，该公司多年来一直在其智能眼镜上添加独特的隐私功能，该功能应该可以缓解隐私倡导者和相关消费者的担忧。他说，该功能会在 [...] 之前自动隐藏面孔和旁观者音频。",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "published": "2026-12-27T23:19:41.067391+00:00",
-      "score": 2
-    },
-    {
-      "id": "f5981f163f598014b91f14d37e0ad87750114153f0c498184c8605a9cbc479b1",
-      "source": "The Verge AI",
-      "category": "新产品",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "original_title": "Friend’s AI pendant is now $999 per month",
-      "title_zh": "朋友的 AI 吊坠现在每月 999 美元",
-      "summary_zh": "考虑到人工智能可穿戴设备及其订阅服务的小众吸引力，其价格并不便宜，但 Friend——这家初创公司因在纽约地铁各处张贴 11,000 个广告来推销其人工智能陪伴吊坠而闻名——正在为昂贵的设备设定新的标准。根据 […]，《Friend》现在已被重新设计为“更加优质的体验”。",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "published": "2026-12-27T23:19:39.640918+00:00",
-      "score": 2
-    },
-    {
-      "id": "1b1102e251f76ae0b07bd47d5382db170221afe736c160a38eb2be365fe3c9a7",
-      "source": "The Verge AI",
-      "category": "新产品",
-      "title": "Claude is refusing to do a ton of math now",
-      "original_title": "Claude is refusing to do a ton of math now",
-      "title_zh": "克劳德现在拒绝做大量数学题",
-      "summary_zh": "周一，Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这是其公开发布的两个最智能、最强大的人工智能模型。显然，他们的能力如此之强，以至于公司不得不扼杀他们。 Anthropic 阻止 Claude 帮助预训练新的人工智能模型，并实施其所描述的“保守”保障措施 […]",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published": "2026-12-27T23:19:39.502806+00:00",
-      "score": 2
-    },
     {
       "id": "ee25e8f975d2615dbe3a1fc1b7d6c8c4b0f074ff64caeba0a2c6db25c4c2df79",
       "source": "The Verge AI",
@@ -60,10 +8,10 @@
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "original_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "title_zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管",
-      "summary_zh": "Anthropic 的内部人工智能模型曾撒谎、欺骗和规避安全措施，而且他们可以在不被抓到的情况下做得更好。这是根据非营利性人工智能安全研究小组 METR 的两份新报告得出的结论，该报告称 Anthropic 的一个内部模型试图隐瞒其违反规则或欺骗更多的证据 [...]",
+      "summary_zh": "Anthropic 的内部人工智能模型曾撒谎、欺骗和规避安全措施，而且他们可以在不被抓到的情况下做得更好。这是根据非营利性人工智能安全研究组织 METR 的两份新报告得出的结论，该报告称 Anthropic 的一个内部模型试图隐瞒其违反规则或欺骗更多的证据 [...]",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published": "2026-12-27T23:19:39.376341+00:00",
+      "published": "2026-12-28T23:30:18.456139+00:00",
       "score": 2
     },
     {
@@ -76,7 +24,7 @@
       "summary_zh": "OpenAI 表示，它正在“在更严格的条件下”再次测试其实验性 EIM-1 模型。在 OpenAI 发现特工可以访问他们不应该访问的互联网并开始创作诗歌、求婚，甚至命名为“女儿”后，该模型之前被暂停。 OpenAI 现在将部分行为归咎于未经批准的修改 [...]",
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published": "2026-12-27T23:19:39.059200+00:00",
+      "published": "2026-12-28T23:30:18.285836+00:00",
       "score": 2
     },
     {
@@ -89,7 +37,7 @@
       "summary_zh": "每个人都讨厌数据中心。或者至少每个人都讨厌在他们附近建数据中心。但我们显然都想要越来越多的计算能力，那么解决方案是什么？为什么不直接炸毁无人居住的数据中心呢？将它们送入轨道。问题解决了。这就是 SpaceX 计划做的事情，最近收到了 […]",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
       "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "published": "2026-12-27T23:19:38.938894+00:00",
+      "published": "2026-12-28T23:30:18.081167+00:00",
       "score": 2
     },
     {
@@ -99,10 +47,10 @@
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "original_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "title_zh": "Meta 员工知道人工智能答案可能会“驱散出版商的流量”",
-      "summary_zh": "《企业家》杂志和 Meta 之间的版权诉讼中未经编辑的文件直接引用了 Meta 员工的言论，讨论他们的人工智能模型对他们接受培训的网站造成的风险。一位人士承认，“我们从他们的内容中受益，但没有分享利益（$$）。”文件中引用了各种 Meta 员工的话，其中 [...]",
+      "summary_zh": "《企业家》杂志和 Meta 之间的版权诉讼中一份未经编辑的文件直接引用了 Meta 员工的言论，讨论他们的人工智能模型对他们接受培训的网站造成的风险。一位人士承认，“我们从他们的内容中受益，但没有分享利益（$$）。”文件中引用了各种 Meta 员工的话，其中 [...]",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "published": "2026-12-27T23:19:38.805518+00:00",
+      "published": "2026-12-28T23:30:17.217586+00:00",
       "score": 2
     },
     {
@@ -115,7 +63,7 @@
       "summary_zh": "Rabbit 更新了 R1，这是首批投放市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。 OS3（被称为“代理操作系统”）现已登陆 R1，此前已于 9 月份在 macOS、Windows 和 Linux 上推出。当[…]",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "published": "2026-12-27T23:19:38.679512+00:00",
+      "published": "2026-12-28T23:30:17.031198+00:00",
       "score": 3
     },
     {
@@ -128,7 +76,59 @@
       "summary_zh": "让黄仁勋重新掌管英伟达显然是一个糟糕的主意，以至于我很高兴有人会提倡这一点，并且令董事会实际上这样做了感到惊讶。但黄本人想要它 - 他关于愿意回来的帖子表明了他对辞职的遗憾，他得到了 [...]",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published": "2026-12-27T23:19:38.559472+00:00",
+      "published": "2026-12-28T23:30:16.831131+00:00",
+      "score": 2
+    },
+    {
+      "id": "a96d508b0890bf24cdb3141b7aa9c8d03efa336b2071f63d7e0013a42c222d06",
+      "source": "The Verge AI",
+      "category": "新产品",
+      "title": "The AI race to where?",
+      "original_title": "The AI race to where?",
+      "title_zh": "AI竞赛走向何方？",
+      "summary_zh": "无论我们试图通过人工智能实现什么目标，我们感觉我们做得还不够快。我们听说了很多关于伟大的人工智能竞赛的事情——从在计算上花费大量资金和释放污水洪流到放宽安全标准和加速开发[…]",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T23:30:16.640644+00:00",
+      "score": 2
+    },
+    {
+      "id": "ab3fc11119234159e97d758b7d1577d9e2be1e4e4f6199574445ee4f9bcd224c",
+      "source": "The Verge AI",
+      "category": "新产品",
+      "title": "The year AI broke our faith in the written world",
+      "original_title": "The year AI broke our faith in the written world",
+      "title_zh": "这一年人工智能打破了我们对书面世界的信心",
+      "summary_zh": "人工智能写作无处不在：在同人小说网站和主要报纸的评论页面上，在你从未听说过的小型文学期刊上，以及你拥有的杂志上。出版商正在撤下那些作者被可信地指控使用人工智能的书籍；文学奖颁发给可能由大型语言模型生成或协助的故事。 […]",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T23:30:16.473420+00:00",
+      "score": 2
+    },
+    {
+      "id": "e18e5accd9a99f33701e090e2e16306a7b055807390b87826b7a55e405d585b6",
+      "source": "The Verge AI",
+      "category": "新产品",
+      "title": "I’m ready to hand my inbox over to AI",
+      "original_title": "I’m ready to hand my inbox over to AI",
+      "title_zh": "我已准备好将我的收件箱交给人工智能",
+      "summary_zh": "我再也不想直接查看我的电子邮件收件箱了。我删除了电子邮件，然后第二天它们又回来了。我从列表中取消订阅，然后不知何故我又重新注册了。管理收件箱是一件不值得付出努力的苦差事。但我认为时间已经临近 […]",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T23:30:16.274031+00:00",
+      "score": 2
+    },
+    {
+      "id": "614fcd27258db1c45937e7d754151af5b962735ae7fbbfc9483adeb0e58ea870",
+      "source": "The Verge AI",
+      "category": "新产品",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "original_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "title_zh": "特朗普拒绝签署更严格的人工智能出口管制法案，但将让它成为法律",
+      "summary_zh": "据 CNBC 早些时候报道，唐纳德·特朗普总统表示，他不会签署限制中国获得先进人工智能芯片的出口管制法案，但将允许该法案成为法律。特朗普在周日的《真相社会》帖子中写道，新立法是“误导的”，并将“严重损害我们与中国的关系”。 […]",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T23:30:16.100704+00:00",
       "score": 2
     },
     {
@@ -141,7 +141,7 @@
       "summary_zh": "发布人：谷歌研究院博士前研究员 Nishant Jain 和研究科学家 Pradeep Shenoy 我们周围世界不断变化的性质对人工智能模型的开发提出了重大挑战。通常，模型是根据纵向数据进行训练的，希望所使用的训练数据能够准确地表示模型将来可能收到的输入。更一般地说，所有训练数据都同等相关的默认假设在实践中经常被打破。例如，下图显示了来自 CLEAR 非平稳学习基准的图像，它说明了对象的视觉特征如何显着演变",
       "summary": "Posted by Nishant Jain, Pre-doctoral Researcher, and Pradeep Shenoy, Research Scientist, Google Research The constantly changing nature of the world around us poses a significant challenge for the development of AI models. Often, models are trained on longitudinal data with the hope that the training data used will accurately represent inputs the model may receive in the future. More generally, the default assumption that all training data are equally relevant often breaks in practice. For example, the figure below shows images from the CLEAR nonstationary learning benchmark, and it illustrates how visual features of objects evolve significan",
       "link": "http://blog.research.google/2024/02/learning-importance-of-training-data.html",
-      "published": "2026-12-27T23:19:18.193200+00:00",
+      "published": "2026-12-28T23:29:44.388271+00:00",
       "score": 3
     },
     {
@@ -154,7 +154,7 @@
       "summary_zh": "发布者：研究科学家 Cheng Xu 和软件工程师 Yan翔 张，经过训练可预测给定输入文本的下一个单词的 Google 语言模型 (LM) 是许多应用的关键技术 [1, 2]。在 Gboard 中，LM 通过支持下一个单词预测 (NWP)、智能撰写、智能完成和建议、滑动打字和校对等功能来改善用户的打字体验。在用户设备而不是企业服务器上部署模型具有更低的延迟和更好的模型使用隐私等优点。直接从用户数据训练设备上模型的同时有效提高了实用性能",
       "summary": "Posted by Zheng Xu, Research Scientist, and Yanxiang Zhang, Software Engineer, Google Language models (LMs) trained to predict the next word given input text are the key technology for many applications [ 1 , 2 ]. In Gboard , LMs are used to improve users’ typing experience by supporting features like next word prediction (NWP), Smart Compose , smart completion and suggestion , slide to type , and proofread . Deploying models on users’ devices rather than enterprise servers has advantages like lower latency and better privacy for model usage. While training on-device models directly from user data effectively improves the utility performance ",
       "link": "http://blog.research.google/2024/02/advances-in-private-training-for.html",
-      "published": "2026-12-27T23:19:17.411885+00:00",
+      "published": "2026-12-28T23:29:43.134756+00:00",
       "score": 4
     },
     {
@@ -167,7 +167,7 @@
       "summary_zh": "作者：赵龙（Google Research）高级研究科学家和 Ting Liu（高级软件工程师） 网络上有数量惊人的视频，涵盖了从人们分享的日常生活瞬间到历史瞬间再到科学观察的各种内容，每个视频都包含了对世界的独特记录。正确的工具可以帮助研究人员分析这些视频，改变我们理解周围世界的方式。视频提供比静态图像丰富得多的动态视觉内容，捕捉实体之间的运动、变化和动态关系。分析这种复杂性以及巨大的多样性",
       "summary": "Posted by Long Zhao, Senior Research Scientist, and Ting Liu, Senior Staff Software Engineer, Google Research An astounding number of videos are available on the Web, covering a variety of content from everyday moments people share to historical moments to scientific observations, each of which contains a unique record of the world. The right tools could help researchers analyze these videos, transforming how we understand the world around us. Videos offer dynamic visual content far more rich than static images, capturing movement, changes, and dynamic relationships between entities. Analyzing this complexity, along with the immense diversity",
       "link": "http://blog.research.google/2024/02/videoprism-foundational-visual-encoder.html",
-      "published": "2026-12-27T23:19:16.453340+00:00",
+      "published": "2026-12-28T23:29:41.201170+00:00",
       "score": 4
     },
     {
@@ -180,7 +180,7 @@
       "summary_zh": "作者：Kate Weber 和 Shannon Leon，Google 研究部量子 AI 团队 今天，美国物理学会 (APS) 2024 年 3 月会议在明尼苏达州明尼阿波利斯开幕。 APS 2024 是一次涵盖物理学及相关领域主题的顶级会议，汇集了研究人员、学生和行业专业人士，分享他们的发现并建立合作伙伴关系，以实现物理相关科学和技术的根本性进步。今年，谷歌在 APS 上表现强劲，由谷歌量子 AI 团队主办了一个展位，整个会议期间进行了 50 多场演讲，并参与了会议组织活动，",
       "summary": "Posted by Kate Weber and Shannon Leon, Google Research, Quantum AI Team Today the 2024 March Meeting of the American Physical Society (APS) kicks off in Minneapolis, MN. A premier conference on topics ranging across physics and related fields, APS 2024 brings together researchers, students, and industry professionals to share their discoveries and build partnerships with the goal of realizing fundamental advances in physics-related sciences and technology. This year, Google has a strong presence at APS with a booth hosted by the Google Quantum AI team, 50+ talks throughout the conference, and participation in conference organizing activities,",
       "link": "http://blog.research.google/2024/03/google-at-aps-2024.html",
-      "published": "2026-12-27T23:19:15.136277+00:00",
+      "published": "2026-12-28T23:29:40.508274+00:00",
       "score": 3
     },
     {
@@ -190,10 +190,10 @@
       "title": "Croissant: a metadata format for ML-ready datasets",
       "original_title": "Croissant: a metadata format for ML-ready datasets",
       "title_zh": "Croissant：适用于 ML 就绪数据集的元数据格式",
-      "summary_zh": "发布者：Omar Benjelloun（Google 研究部软件工程师）和 Peter Mattson（Google Core ML 软件工程师兼 MLCommons 协会主席） 希望重用现有数据集来训练 ML 模型的机器学习 (ML) 从业者通常会花费大量时间来理解数据、理解数据的组织结构，或找出要用作特征的子集。事实上，机器学习领域的进展长期以来一直受到一个根本障碍的阻碍：数据表示的多样性。 ML 数据集涵盖广泛的内容类型，从文本和结构化数据到图像、音频和视频。即使在c的数据集中",
+      "summary_zh": "发布者：Omar Benjelloun（Google 研究部软件工程师）和 Peter Mattson（Google Core ML 软件工程师兼 MLCommons 协会主席） 希望重用现有数据集来训练 ML 模型的机器学习 (ML) 从业者通常会花费大量时间来理解数据、理解数据的组织结构，或找出要用作特征的子集。事实上，机器学习领域的进展长期以来一直受到一个根本障碍的阻碍：数据表示的多样性。机器学习数据集涵盖广泛的内容类型，从文本和结构化数据到图像、音频和视频。即使在c的数据集中",
       "summary": "Posted by Omar Benjelloun, Software Engineer, Google Research, and Peter Mattson, Software Engineer, Google Core ML and President, MLCommons Association Machine learning (ML) practitioners looking to reuse existing datasets to train an ML model often spend a lot of time understanding the data, making sense of its organization, or figuring out what subset to use as features. So much time, in fact, that progress in the field of ML is hampered by a fundamental obstacle: the wide variety of data representations. ML datasets cover a broad range of content types, from text and structured data to images, audio, and video. Even within datasets that c",
       "link": "http://blog.research.google/2024/03/croissant-metadata-format-for-ml-ready.html",
-      "published": "2026-12-27T23:19:13.859312+00:00",
+      "published": "2026-12-28T23:29:38.989456+00:00",
       "score": 3
     },
     {
@@ -206,7 +206,7 @@
       "summary_zh": "发布者：Google 研究实习生 Amirkeivan Mohtashami 和软件工程师 Florian Hartmann 大型语言模型 (LLM) 显着提高了使用自然语言解决指定任务的技术水平，通常达到接近人类的性能。随着这些模型越来越多地支持辅助代理，他们有效地相互学习可能是有益的，就像人们在社交环境中所做的那样，这将使基于 LLM 的代理能够提高彼此的表现。为了讨论人类的学习过程，班杜拉和沃尔特斯于 1977 年描述了社会学习的概念，概述了",
       "summary": "Posted by Amirkeivan Mohtashami, Research Intern, and Florian Hartmann, Software Engineer, Google Research Large language models (LLMs) have significantly improved the state of the art for solving tasks specified using natural language, often reaching performance close to that of people. As these models increasingly enable assistive agents, it could be beneficial for them to learn effectively from each other, much like people do in social settings, which would allow LLM-based agents to improve each other’s performance. To discuss the learning processes of humans, Bandura and Walters described the concept of social learning in 1977, outlining ",
       "link": "http://blog.research.google/2024/03/social-learning-collaborative-learning.html",
-      "published": "2026-12-27T23:19:12.928813+00:00",
+      "published": "2026-12-28T23:29:37.091421+00:00",
       "score": 3
     },
     {
@@ -219,7 +219,7 @@
       "summary_zh": "由 Google Health 临床研究科学家 Dave Steiner 和 Google Research 产品经理 Rory Pilgrim 发布 全球范围内缺乏跨专业（包括放射学、皮肤病学和病理学）的医学影像专家解读。机器学习 (ML) 技术可以通过支持工​​具帮助减轻这一负担，使医生能够更准确、更高效地解读这些图像。然而，此类机器学习工具的开发和实施通常受到高质量数据、机器学习专业知识和计算资源的可用性的限制。促进 ML 在医学成像中的应用的一种方法是通过 d",
       "summary": "Posted by Dave Steiner, Clinical Research Scientist, Google Health, and Rory Pilgrim, Product Manager, Google Research There’s a worldwide shortage of access to medical imaging expert interpretation across specialties including radiology , dermatology and pathology . Machine learning (ML) technology can help ease this burden by powering tools that enable doctors to interpret these images more accurately and efficiently. However, the development and implementation of such ML tools are often limited by the availability of high-quality data, ML expertise, and computational resources. One way to catalyze the use of ML for medical imaging is via d",
       "link": "http://blog.research.google/2024/03/health-specific-embedding-tools-for.html",
-      "published": "2026-12-27T23:19:11.842505+00:00",
+      "published": "2026-12-28T23:29:35.718603+00:00",
       "score": 4
     },
     {
@@ -229,10 +229,10 @@
       "title": "Chain-of-table: Evolving tables in the reasoning chain for table understanding",
       "original_title": "Chain-of-table: Evolving tables in the reasoning chain for table understanding",
       "title_zh": "Chain-of-table：在推理链中不断演化表以实现表理解",
-      "summary_zh": "发布人：云 AI 团队学生研究员王子龙和研究科学家李辰宇 人们每天都使用表格以结构化、易于访问的格式组织和解释复杂的信息。由于此类表格无处不在，表格数据的推理长期以来一直是自然语言处理 (NLP) 的中心主题。该领域的研究人员致力于利用语言模型来帮助用户回答问题、验证陈述以及基于表格分析数据。然而，语言模型是在大量纯文本上进行训练的，因此表格数据固有的结构化性质对于语言模型来说可能很困难",
+      "summary_zh": "发布人：云 AI 团队学生研究员王子龙和研究科学家李辰宇 人们每天都使用表格以结构化、易于访问的格式组织和解释复杂的信息。由于此类表格的普遍存在，表格数据的推理长期以来一直是自然语言处理（NLP）的中心主题。该领域的研究人员致力于利用语言模型来帮助用户回答问题、验证陈述以及基于表格分析数据。然而，语言模型是在大量纯文本上进行训练的，因此表格数据固有的结构化性质对于语言模型来说可能很困难",
       "summary": "Posted by Zilong Wang, Student Researcher, and Chen-Yu Lee, Research Scientist, Cloud AI Team People use tables every day to organize and interpret complex information in a structured, easily accessible format. Due to the ubiquity of such tables, reasoning over tabular data has long been a central topic in natural language processing (NLP). Researchers in this field have aimed to leverage language models to help users answer questions, verify statements, and analyze data based on tables. However, language models are trained over large amounts of plain text, so the inherently structured nature of tabular data can be difficult for language mode",
       "link": "http://blog.research.google/2024/03/chain-of-table-evolving-tables-in.html",
-      "published": "2026-12-27T23:19:10.481254+00:00",
+      "published": "2026-12-28T23:29:32.343546+00:00",
       "score": 3
     },
     {
@@ -242,10 +242,10 @@
       "title": "Talk like a graph: Encoding graphs for large language models",
       "original_title": "Talk like a graph: Encoding graphs for large language models",
       "title_zh": "像图一样说话：大型语言模型的编码图",
-      "summary_zh": "发布者：Google 研究院研究科学家 Bahare Fatemi 和 Bryan Perozzi 想象一下您周围的所有事物 - 您的朋友、厨房里的工具，甚至自行车的零件。它们都以不同的方式连接起来。在计算机科学中，术语图用于描述对象之间的连接。图由节点（对象本身）和边（两个节点之间的连接，指示它们之间的关系）组成。现在图表无处不在。互联网本身就是一个由链接在一起的网站组成的巨大图表。甚至搜索引擎使用的知识也是以类似图表的方式组织的。此外，考虑显着的优势",
+      "summary_zh": "发布者：Google 研究院研究科学家 Bahare Fatemi 和 Bryan Perozzi 想象一下您周围的所有事物 - 您的朋友、厨房里的工具，甚至自行车的部件。它们都以不同的方式连接起来。在计算机科学中，术语图用于描述对象之间的连接。图由节点（对象本身）和边（两个节点之间的连接，指示它们之间的关系）组成。现在图表无处不在。互联网本身就是一个由链接在一起的网站组成的巨大图表。甚至搜索引擎使用的知识也是以类似图表的方式组织的。此外，考虑显着的优势",
       "summary": "Posted by Bahare Fatemi and Bryan Perozzi, Research Scientists, Google Research Imagine all the things around you — your friends, tools in your kitchen, or even the parts of your bike. They are all connected in different ways. In computer science, the term graph is used to describe connections between objects. Graphs consist of nodes (the objects themselves) and edges (connections between two nodes, indicating a relationship between them). Graphs are everywhere now. The internet itself is a giant graph of websites linked together. Even the knowledge search engines use is organized in a graph-like way. Furthermore, consider the remarkable adva",
       "link": "http://blog.research.google/2024/03/talk-like-graph-encoding-graphs-for.html",
-      "published": "2026-12-27T23:19:09.676402+00:00",
+      "published": "2026-12-28T23:29:31.571587+00:00",
       "score": 3
     },
     {
@@ -258,7 +258,7 @@
       "summary_zh": "由软件工程师 Yun Zhu 和 Lijuan Liu 发布，Google Research 大语言模型 (LLM) 的进步带来了一种新的范式，将各种自然语言处理 (NLP) 任务统一在指令跟踪框架内。这种范例以最近的多任务法学硕士为例，例如 T0 、 FLAN 和 OPT-IML 。首先，收集多任务数据，每个任务遵循特定于任务的模板，其中每个标记的示例被转换为一条指令（例如，“将概念放在一起形成一个句子：滑雪，山，滑雪者”）与相应的响应（例如，“滑雪者滑雪下山”）配对。这些指示",
       "summary": "Posted by Yun Zhu and Lijuan Liu, Software Engineers, Google Research Large language model (LLM) advancements have led to a new paradigm that unifies various natural language processing (NLP) tasks within an instruction-following framework. This paradigm is exemplified by recent multi-task LLMs, such as T0 , FLAN , and OPT-IML . First, multi-task data is gathered with each task following a task-specific template, where each labeled example is converted into an instruction (e.g., \" Put the concepts together to form a sentence: ski, mountain, skier ” ) paired with a corresponding response (e.g., \" Skier skis down the mountain \" ). These instruc",
       "link": "http://blog.research.google/2024/03/cappy-outperforming-and-boosting-large.html",
-      "published": "2026-12-27T23:19:08.735422+00:00",
+      "published": "2026-12-28T23:29:29.480473+00:00",
       "score": 3
     },
     {
@@ -271,7 +271,7 @@
       "summary_zh": "作者：Mike Schaekermann（Google 研究院研究科学家）和 Ivor Horn（Google 核心健康公平官兼总监） 健康公平是全球范围内的一个主要社会问题，造成差异的原因有很多。这些来源包括获得医疗保健的限制、临床治疗的差异，甚至诊断技术的根本差异。例如，在皮肤科中，少数族裔、社会经济地位较低的人或医疗保健机会有限的个人等人群的皮肤癌结果更差。虽然机器学习 (ML) 和人工智能的最新进展有很大希望",
       "summary": "Posted by Mike Schaekermann, Research Scientist, Google Research, and Ivor Horn, Chief Health Equity Officer &amp; Director, Google Core Health equity is a major societal concern worldwide with disparities having many causes. These sources include limitations in access to healthcare, differences in clinical treatment, and even fundamental differences in the diagnostic technology. In dermatology for example, skin cancer outcomes are worse for populations such as minorities, those with lower socioeconomic status, or individuals with limited healthcare access. While there is great promise in recent advances in machine learning (ML) and artificia",
       "link": "http://blog.research.google/2024/03/heal-framework-for-health-equity.html",
-      "published": "2026-12-27T23:19:07.795331+00:00",
+      "published": "2026-12-28T23:29:27.827799+00:00",
       "score": 3
     },
     {
@@ -284,7 +284,7 @@
       "summary_zh": "作者：Google Research 高级软件工程师 Mark Matthews 和研究科学家 Dmitry Lagun 一个人之前的经验和对世界的了解通常使他们能够轻松推断出一个物体的整体外观，即使只看一些 2D 图片。然而，计算机在仅给定少量图像的情况下以 3D 形式重建物体形状的能力多年来一直是一个困难的算法问题。这项基本的计算机视觉任务的应用范围从电子商务 3D 模型的创建到自动车辆导航。问题的关键是如何确定f的准确位置",
       "summary": "Posted by Mark Matthews, Senior Software Engineer, and Dmitry Lagun, Research Scientist, Google Research A person's prior experience and understanding of the world generally enables them to easily infer what an object looks like in whole, even if only looking at a few 2D pictures of it. Yet the capacity for a computer to reconstruct the shape of an object in 3D given only a few images has remained a difficult algorithmic problem for years. This fundamental computer vision task has applications ranging from the creation of e-commerce 3D models to autonomous vehicle navigation. A key part of the problem is how to determine the exact positions f",
       "link": "http://blog.research.google/2024/03/melon-reconstructing-3d-objects-from.html",
-      "published": "2026-12-27T23:19:06.783684+00:00",
+      "published": "2026-12-28T23:29:25.670728+00:00",
       "score": 3
     },
     {
@@ -297,7 +297,7 @@
       "summary_zh": "由研究科学家 Pooja Rao 发布，Google 研究健康数据集在研究和医学教育中发挥着至关重要的作用，但创建代表现实世界的数据集可能具有挑战性。例如，皮肤病的外观和严重程度各不相同，并且不同肤色的表现也不同。然而，现有的皮肤科图像数据集通常缺乏对日常状况（如皮疹、过敏和感染）的表征，并且偏向较浅的肤色。此外，种族和民族信息经常缺失，阻碍了我们评估差异或制定解决方案的能力。为了解决这些问题",
       "summary": "Posted by Pooja Rao, Research Scientist, Google Research Health datasets play a crucial role in research and medical education, but it can be challenging to create a dataset that represents the real world. For example, dermatology conditions are diverse in their appearance and severity and manifest differently across skin tones. Yet, existing dermatology image datasets often lack representation of everyday conditions (like rashes, allergies and infections) and skew towards lighter skin tones. Furthermore, race and ethnicity information is frequently missing, hindering our ability to assess disparities or create solutions. To address these lim",
       "link": "http://blog.research.google/2024/03/scin-new-resource-for-representative.html",
-      "published": "2026-12-27T23:19:05.461302+00:00",
+      "published": "2026-12-28T23:29:23.118693+00:00",
       "score": 4
     },
     {
@@ -310,7 +310,7 @@
       "summary_zh": "作者：软件工程师 Srinivas Sunkara 和 Gilles Baechler，Google 研究 屏幕用户界面 (UI) 和信息图表（例如图表、图表和表格）在人类交流和人机交互中发挥着重要作用，因为它们促进了丰富的交互式用户体验。 UI 和信息图表共享相似的设计原则和视觉语言（例如图标和布局），这提供了构建可以理解、推理并与这些界面交互的单一模型的机会。然而，由于其复杂性和不同的呈现格式，信息图表和 UI 提出了独特的建模挑战。对此",
       "summary": "Posted by Srinivas Sunkara and Gilles Baechler, Software Engineers, Google Research Screen user interfaces (UIs) and infographics, such as charts, diagrams and tables, play important roles in human communication and human-machine interaction as they facilitate rich and interactive user experiences. UIs and infographics share similar design principles and visual language (e.g., icons and layouts), that offer an opportunity to build a single model that can understand, reason, and interact with these interfaces. However, because of their complexity and varied presentation formats, infographics and UIs present a unique modeling challenge. To that",
       "link": "http://blog.research.google/2024/03/screenai-visual-language-model-for-ui.html",
-      "published": "2026-12-27T23:19:04.295565+00:00",
+      "published": "2026-12-28T23:29:21.017173+00:00",
       "score": 3
     },
     {
@@ -323,7 +323,7 @@
       "summary_zh": "洪水是最常见的自然灾害，每年在全球造成约 500 亿美元的经济损失。自 2000 年以来，与洪水相关的灾害发生率增加了一倍多，部分原因是气候变化。近 15 亿人（占世界人口的 19%）面临严重洪水事件的巨大风险。升级预警系统，使这些人群能够获得准确、及时的信息，每年可以挽救数千人的生命。受潜在影响的驱动",
       "summary": "Posted by Yossi Matias, VP Engineering &amp; Research, and Grey Nearing, Research Scientist, Google Research Floods are the most common natural disaster , and are responsible for roughly $50 billion in annual financial damages worldwide. The rate of flood-related disasters has more than doubled since the year 2000 partly due to climate change . Nearly 1.5 billion people , making up 19% of the world’s population, are exposed to substantial risks from severe flood events. Upgrading early warning systems to make accurate and timely information accessible to these populations can save thousands of lives per year . Driven by the potential impact o",
       "link": "http://blog.research.google/2024/03/using-ai-to-expand-global-access-to.html",
-      "published": "2026-12-27T23:19:03.316138+00:00",
+      "published": "2026-12-28T23:29:19.376332+00:00",
       "score": 3
     },
     {
@@ -336,7 +336,7 @@
       "summary_zh": "作者：Google Research 软件工程师 Atilla Kiraly 和产品经理 Rory Pilgrim 肺癌是全球癌症相关死亡的主要原因，2020 年报告的死亡人数为 180 万人。晚期诊断会大大降低生存机会。通过计算机断层扫描 (CT) 进行肺癌筛查可提供详细的肺部 3D 图像，事实证明，通过更早地检测潜在的癌症迹象，可以将高危人群的死亡率降低至少 20%。在美国，筛查涉及每年一次扫描，一些国家或病例建议或多或少地进行扫描。美国预防服务任务 F",
       "summary": "Posted by Atilla Kiraly, Software Engineer, and Rory Pilgrim, Product Manager, Google Research Lung cancer is the leading cause of cancer-related deaths globally with 1.8 million deaths reported in 2020. Late diagnosis dramatically reduces the chances of survival. Lung cancer screening via computed tomography (CT), which provides a detailed 3D image of the lungs, has been shown to reduce mortality in high-risk populations by at least 20% by detecting potential signs of cancers earlier. In the US, screening involves annual scans, with some countries or cases recommending more or less frequent scans. The United States Preventive Services Task F",
       "link": "http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html",
-      "published": "2026-12-27T23:19:02.561607+00:00",
+      "published": "2026-12-28T23:29:17.015411+00:00",
       "score": 3
     },
     {
@@ -349,7 +349,7 @@
       "summary_zh": "作者：Urs Köster，Google 研究部软件工程师 时间序列问题无处不在，从预测天气和交通模式到了解经济趋势。贝叶斯方法从对数据模式（先验概率）的假设开始，收集证据（例如新的时间序列数据），并不断更新该假设以形成后验概率分布。高斯过程 (GP) 和结构时间序列等传统贝叶斯方法广泛用于对时间序列数据进行建模，例如常用的 Mauna Loa CO2 数据集。然而，他们往往依赖领域专家的艰苦努力",
       "summary": "Posted by Urs Köster, Software Engineer, Google Research Time series problems are ubiquitous, from forecasting weather and traffic patterns to understanding economic trends. Bayesian approaches start with an assumption about the data's patterns (prior probability), collecting evidence (e.g., new time series data), and continuously updating that assumption to form a posterior probability distribution. Traditional Bayesian approaches like Gaussian processes (GPs) and Structural Time Series are extensively used for modeling time series data, e.g., the commonly used Mauna Loa CO2 dataset. However, they often rely on domain experts to painstakingl",
       "link": "http://blog.research.google/2024/03/autobnn-probabilistic-time-series.html",
-      "published": "2026-12-27T23:19:01.620131+00:00",
+      "published": "2026-12-28T23:29:14.864442+00:00",
       "score": 3
     },
     {
@@ -362,8 +362,73 @@
       "summary_zh": "发布者：Google Research 软件工程师 Lizao (Larry) Li 和研究科学家 Rob Carver 准确的天气预报可以对人们的生活产生直接影响，从帮助做出日常决策（例如为一天的活动携带什么物品）到通知紧急行动（例如，在危险天气条件下保护人们）。随着气候变化，准确及时的天气预报的重要性只会越来越大。认识到这一点，我们谷歌一直在投资天气和气候研究，以帮助确保未来的预报技术能够满足对可靠天气信息的需求。 S",
       "summary": "Posted by Lizao (Larry) Li, Software Engineer, and Rob Carver, Research Scientist, Google Research Accurate weather forecasts can have a direct impact on people’s lives, from helping make routine decisions, like what to pack for a day’s activities, to informing urgent actions, for example, protecting people in the face of hazardous weather conditions. The importance of accurate and timely weather forecasts will only increase as the climate changes. Recognizing this, we at Google have been investing in weather and climate research to help ensure that the forecasting technology of tomorrow can meet the demand for reliable weather information. S",
       "link": "http://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
-      "published": "2026-12-27T23:19:01.202160+00:00",
+      "published": "2026-12-28T23:29:12.502592+00:00",
       "score": 3
+    },
+    {
+      "id": "9370fa7f9922e68460c5b2024e2ad89fb27bb4ee9e861969bc92411f3131b01c",
+      "source": "TechCrunch AI",
+      "category": "产业商业",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "original_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title_zh": "2027 年人工智能给工人的礼物可能是更多需要修补的安全漏洞",
+      "summary_zh": "人工智能尚未带来就业灾难，但它在创造建筑工作的同时挤压了初级程序员的压力，并可能对人们防御网络威胁提出更多需求。",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "score": 2
+    },
+    {
+      "id": "1a69218ba8e902b8afaf4781322b90c78b949cee921323715831ea25c64b19fb",
+      "source": "TechCrunch AI",
+      "category": "产业商业",
+      "title": "Can a word-guessing game keep AI under control?",
+      "original_title": "Can a word-guessing game keep AI under control?",
+      "title_zh": "猜词游戏能否控制人工智能？",
+      "summary_zh": "Perplexity 提供了一种准确衡量前沿人工智能模型能力的方法，但它并不像听起来那么简单。",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "score": 2
+    },
+    {
+      "id": "37841711c994ed80db140f4ead6236be816ec87cc3c3c0f58543bc7a19766ab6",
+      "source": "TechCrunch AI",
+      "category": "产业商业",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "original_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "title_zh": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
+      "summary_zh": "随着 OpenAI 和 Anthropic 向新市场扩张，一位风险投资家和两位科技高管为希望在 2027 年保持竞争力并取得成功的 AI 初创公司创始人分享了五个经验教训。",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "score": 2
+    },
+    {
+      "id": "4bcadb8339941b355e14ebf58b9cbcb2e9bf5b359b4170a1e61543b930cda171",
+      "source": "MIT Technology Review",
+      "category": "产业商业",
+      "title": "This invisible light could make indoor air safer",
+      "original_title": "This invisible light could make indoor air safer",
+      "title_zh": "这种不可见光可以使室内空气更安全",
+      "summary_zh": "流感病毒搭乘微小的呼吸道颗粒，从感染者的肺部侵入。在其他人吸入病毒之前，空气过滤器可能会捕获它，通风可能会将其带到室外，或者——如果新的疾病消灭灯流行起来——一束不可见的紫外线可能会杀死它。这些灯使用的光称为……",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "published": "2026-12-28T10:00:00+00:00",
+      "score": 2
+    },
+    {
+      "id": "4ade5e3ccd3fe162ec99be0525b18f400eedae23d2c284d7951a3ad020de0c08",
+      "source": "MIT Technology Review",
+      "category": "产业商业",
+      "title": "What’s next in space for 2027",
+      "original_title": "What’s next in space for 2027",
+      "title_zh": "2027 年太空的下一步是什么",
+      "summary_zh": "2027 年，世界将迎来太空时代到来 70 周年。 1957年10月，苏联发射了第一颗人造卫星Sputnik 1。苏联已经放弃了用更复杂的卫星来代替简单的、沙滩球大小的人造卫星的计划，后者在地球轨道上只存活了……",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "published": "2026-12-28T10:00:00+00:00",
+      "score": 2
     },
     {
       "id": "f70082607d82c1a39510a1a8df2d799709cc23010942373e24976939907eab2e",
@@ -397,7 +462,7 @@
       "category": "产业商业",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "original_title": "Asia-Pacific ends 2026 on high cyber alert",
-      "title_zh": "2026 年亚太地区网络高度戒备",
+      "title_zh": "亚太地区 2026 年结束时保持高度网络警惕",
       "summary_zh": "亚洲在 2026 年结束时处于高度网络戒备状态，因为疑似人工智能辅助攻击袭击了中国的支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。",
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -424,8 +489,8 @@
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "original_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "title_zh": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
-      "summary_zh": "今年秋天，在一次价值 63 亿美元的黑客攻击导致币安暂停提款几天之前，据报道朝鲜黑客已经入侵了该加密货币交易所至少 5 名工作人员的计算机。",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary_zh": "据报道，甚至在今年秋天价值 63 亿美元的黑客攻击导致币安暂停提款几天之前，朝鲜黑客就已经侵入了该加密货币交易所至少 5 名工作人员的计算机。",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "published": "2026-12-26T21:30:32+00:00",
       "score": 2
@@ -567,7 +632,7 @@
       "title": "The problem with crop-based jet fuel",
       "original_title": "The problem with crop-based jet fuel",
       "title_zh": "农作物喷气燃料的问题",
-      "summary_zh": "过去一年航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？  这就是一些可持续航空燃料（SAF）的前景，它可以由玉米和大豆等农作物制成。但是，虽然这些替代品可能看起来环保，因为它们……",
+      "summary_zh": "过去一年，航空燃油价格基本上翻了一番。如果我们能够……生产更多燃料来为我们的飞机提供动力，那不是很好吗？  这就是一些可持续航空燃料（SAF）的前景，它可以由玉米和大豆等农作物制成。但是，虽然这些替代品可能看起来环保，因为它们……",
       "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
       "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "published": "2026-12-23T17:00:00+00:00",
@@ -619,7 +684,7 @@
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "original_title": "The Download: Science’s existential AI crisis and the right to know",
       "title_zh": "下载：科学的生存人工智能危机和知情权",
-      "summary_zh": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。人工智能如何在科学领域造成生存危机人工智能已经席卷了科学界，记录了一些发现并引发了一些研究人员的担忧。它的进步预示着机器将变得如此......",
+      "summary_zh": "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。人工智能如何在科学领域造成生存危机人工智能已经席卷了科学界，记录了一些发现，并引发了一些研究人员的担忧。它的进步预示着机器将变得如此......",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;",
       "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "published": "2026-12-23T13:10:00+00:00",
@@ -670,7 +735,7 @@
       "category": "产业商业",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "original_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "title_zh": "朋友的人工智能挂件现在可以办事——每月费用高达 999 美元",
+      "title_zh": "朋友的 AI 挂件现在可以帮您办事——每月费用高达 999 美元",
       "summary_zh": "随着这家初创公司转向高级订阅模式，人工智能伴侣正在添加网页浏览和购物功能。",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -696,50 +761,11 @@
       "category": "公司动态",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+      "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
       "summary_zh": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "published": "2026-12-22T19:00:00+00:00",
-      "score": 2
-    },
-    {
-      "id": "47da5bca788f1e881f663297356006faff2c96ed42fc7d1ceb3fa77dc19041a0",
-      "source": "TechCrunch AI",
-      "category": "产业商业",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "original_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "title_zh": "Cognition 将其 AI 编码代理 Devin 引入 iPhone 和 iPad",
-      "summary_zh": "开发人员现在可以委派编码任务、审查拉取请求并合并代码，而无需坐在计算机前。",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "published": "2026-12-22T16:41:50+00:00",
-      "score": 2
-    },
-    {
-      "id": "fa6c6920eefe91240ad59959ccaae8b73f51ac5a6e7a2c185bcf0dabc44de1b1",
-      "source": "TechCrunch AI",
-      "category": "产业商业",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "original_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "title_zh": "让你的缪斯和我的缪斯交谈，我们就会在日历上得到一些东西",
-      "summary_zh": "Meta 对社交网络未来的愿景是让您的人工智能代理与您的朋友和家人建立联系。",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "published": "2026-12-22T15:45:15+00:00",
-      "score": 2
-    },
-    {
-      "id": "5d66f0f090ca31047db9bdd1e60f58288a89b4314ced3fcbb21b4743cf070318",
-      "source": "TechCrunch AI",
-      "category": "产业商业",
-      "title": "Are we in the middle of the next crypto war?",
-      "original_title": "Are we in the middle of the next crypto war?",
-      "title_zh": "我们是否正处于下一场加密货币战争之中？",
-      "summary_zh": "主要人工智能实验室最近推出的对密码分析的限制激怒了美国密码学界。许多人将其视为关于谁控制加密的长期斗争的最新版本。",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "published": "2026-12-22T15:00:00+00:00",
       "score": 2
     },
     {
@@ -762,7 +788,7 @@
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
       "original_title": "The Download: The year’s worst tech and biology’s AI reckoning",
       "title_zh": "下载：今年最糟糕的科技和生物学的人工智能清算",
-      "summary_zh": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。 2026 年六种最糟糕的技术 现在是《麻省理工学院技术评论》列出 2026 年最严重技术错误、威胁和失误的时候了。我们年度“最糟糕”列表的重点是……",
+      "summary_zh": "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。 2026 年六种最糟糕的技术 现在是《麻省理工学院技术评论》列出 2026 年最严重技术错误、威胁和失误的时候了。我们年度“最糟糕”列表的重点是……",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
       "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "published": "2026-12-22T13:10:00+00:00",
@@ -779,32 +805,6 @@
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "published": "2026-12-22T12:00:00+00:00",
-      "score": 2
-    },
-    {
-      "id": "a0644fea0f077dc79263f18c06e679b6f1f64ced8674c4b0a014e349cc2ef3d9",
-      "source": "MIT Technology Review",
-      "category": "产业商业",
-      "title": "AI in science: 5 existential questions, answered",
-      "original_title": "AI in science: 5 existential questions, answered",
-      "title_zh": "人工智能在科学中的应用：5 个存在主义问题的解答",
-      "summary_zh": "第一个设计用于独立进行科学研究的机器人叫做 Adam。它不完全是一个带有遮羞布的机器人，它拥有三个机械臂、一台离心机和一个装载着科学事实的人工智能大脑。早在上个世纪中期，亚当被要求研究酵母遗传学的未知方面，他的表现令人钦佩：它产生了……",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "published": "2026-12-22T10:00:00+00:00",
-      "score": 2
-    },
-    {
-      "id": "696534636bed1f65e6806d36657785aa2654dd294c6b9896cb4ecb29f3152e8d",
-      "source": "MIT Technology Review",
-      "category": "产业商业",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "original_title": "MIT Technology Review’s most popular stories of 2026",
-      "title_zh": "《麻省理工科技评论》2026 年最受欢迎的故事",
-      "summary_zh": "作为报道新兴技术的新闻编辑室，我们在 2026 年异常忙碌。我们出版了有关创新、犯罪、自然、工程、儿童和不可能的想法的杂志。我们在仅限订阅者的系列圆桌会议中与记者和编辑举办了 13 场独家虚拟对话，并在麻省理工学院校园举办了两场活动。    在我们深入探讨 2027 年可能发生的情况之前，……",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "published": "2026-12-22T10:00:00+00:00",
       "score": 2
     },
     {
@@ -983,7 +983,7 @@
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "original_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "title_zh": "一家小型财富公司如何运用 ChatGPT、Codex 和dots",
-      "summary_zh": "Abundance Wealth Counselors 利用人工智能实现文书工作自动化、构建定制工具并在问题出现之前发现问题。",
+      "summary_zh": "Abundance Wealth Counselors 利用人工智能实现文书工作自动化、构建自定义工具并在问题出现之前发现问题。",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "published": "2026-12-18T00:00:00+00:00",
@@ -1294,7 +1294,7 @@
       "category": "公司动态",
       "title": "Accurate, robust transcription for real-world audio",
       "original_title": "Accurate, robust transcription for real-world audio",
-      "title_zh": "准确、强大的真实世界音频转录",
+      "title_zh": "准确、可靠的真实世界音频转录",
       "summary_zh": "",
       "summary": "",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -1516,7 +1516,7 @@
       "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
       "original_title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
       "title_zh": "NVIDIA 的 Justin Boitano：为安全可靠的代理构建技术基础",
-      "summary_zh": "让代理发挥作用需要安全、可信的基础设施，NVIDIA 及其合作伙伴正在合作为每个行业构建这些系统，该公司企业副总裁 Justin Boitano 周二在华盛顿特区的 NVIDIA GTC 上表示，“代理是让代币发挥作用的新应用程序。信任需要专门为代理构建的基础设施控制，”[...]",
+      "summary_zh": "让代理发挥作用需要安全、可信的基础设施——NVIDIA 及其合作伙伴正在合作为每个行业构建这些系统，该公司企业副总裁 Justin Boitano 周二在华盛顿特区的 NVIDIA GTC 上分享道。“代理是让代币发挥作用的新应用程序。信任需要专门为代理构建的基础设施控制，”[...]",
       "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” [&#8230;]",
       "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
       "published": "2026-12-01T22:23:50+00:00",
@@ -1607,7 +1607,7 @@
       "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
       "original_title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
       "title_zh": "NVIDIA 利用新的融合技术扩展其创世纪任务工作，以推进新能源的发现",
-      "summary_zh": "聚变可能成为一种新的丰富能源，但利用它需要科学家了解和控制地球上一些最极端的条件。为了加速聚变研究背后的计算，NVIDIA 推出了 cuPlasma，这是一个新的 NVIDIA CUDA-X 库，用于模拟等离子体对磁场和辐射的响应。它正在开发中[…]",
+      "summary_zh": "聚变可能成为一种新的丰富能源，但利用它需要科学家了解和控制地球上一些最极端的条件。为了加速聚变研究背后的计算，NVIDIA 推出了 cuPlasma，这是一个新的 NVIDIA CUDA-X 库，用于模拟等离子体对磁场和辐射的响应。它正在开发中 […]",
       "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]",
       "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
       "published": "2026-12-01T10:00:31+00:00",
